@@ -12,7 +12,8 @@
 * Depth of inheritance
 * lass couping
 
-* Indice de mantenibilidad: Calcula un valor de indice entre 0 y 100, lo cual representa la relativa facilidad de mantener el código. Un valor alto significa una mejor mantenibilidad.
+## Indice de mantenibilidad: 
+Calcula un valor de indice entre 0 y 100, lo cual representa la relativa facilidad de mantener el código. Un valor alto significa una mejor mantenibilidad.
 > Umbrales:
 * entre 0 - 9 = rojo (Dificil de mantener)
 * entre 10 - 19 = Amarillo (Medio de mantener)
