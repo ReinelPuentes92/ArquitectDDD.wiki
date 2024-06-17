@@ -28,7 +28,7 @@ El nombre de la prueba unitaria debe representar lo que hace realmente la prueba
 
 Ejemplo: ProcesarRetiro_CuandoMontoEsMayoAlSaldo_SaldoInsuficiente
 
-#Recomendaciones
+# Recomendaciones
 - Al crear una clase de prueba, el nombre debe seguir el formato [NombreClase]Test: UserTest, CustomerTest.
 - Los métodos de prueba no deben tener parámetros.
 - los métodos de prueba deben ser de tipo Void.
