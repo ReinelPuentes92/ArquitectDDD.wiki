@@ -1,4 +1,4 @@
-Arquitectura Orientada al Dominio
+# Arquitectura Orientada al Dominio
 - Esta compuesta por 3 capas Application Layer, Domain Model, Infraestructura
 - Proporcionar una base consolidada para un tipo concreto de aplicaciones. "Aplicaciones empresariales complejas".
 - Este tipo de arquitectura es empleada para aplicaciones que cuya vida es relativamente larga y que tiene un alto volumen de cambios evolutivos.
@@ -6,7 +6,7 @@ Arquitectura Orientada al Dominio
 - El objetivo es que todo se pueda realizar con el menor impacto posible sobre el resto de la aplicacion.
 - La comunicacion entre capas se seraliza a traves de interfaces y se mapean por medio de inyeccion de dependencias.
 
-Microservicios (DDD)
+# Microservicios (DDD)
 - El microservicio solo debe cumplir un unico fin.
 - Hace referencia a los problemas como dominios.
 - Describe areas con problemas independientes como contextos delimitados.
@@ -45,7 +45,7 @@ Common: Clases base, interface & funciones comunes.
 Mapper: mapeo de objetos (DTO / Entidades & Viceversa)
 Logging: Trazabilidad (Stack trace)
 
-Arquetipo
+# Arquetipo
 
 ![image](https://github.com/ReinelPuentes92/ArquitectDDD/assets/56853061/a61b0ee3-e871-4a55-9003-f8ac1b4c4059)
 
