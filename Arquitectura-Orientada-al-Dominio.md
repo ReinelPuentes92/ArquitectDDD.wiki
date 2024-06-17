@@ -48,3 +48,8 @@ Logging: Trazabilidad (Stack trace)
 Arquetipo
 
 ![image](https://github.com/ReinelPuentes92/ArquitectDDD/assets/56853061/a61b0ee3-e871-4a55-9003-f8ac1b4c4059)
+
+# Métodos de extensión
+- Los métodos de extensión, como su nombre indica, son métodos adicionales.
+- Los métodos de extensión permiten inyectar métodos adicionales sin modificar, derivar o recompilar la clase, estructura o interfaz original.
+
