@@ -13,3 +13,23 @@
 - Es facil de leer y entender.
 - Es facil de mantener.
 - Puedes confiar en el.
+
+# Requisitos de las clases  de P.U
+- El atributo [TestClass]: Obligatorio en cualquier clase que contenga métodos de prueba unitaria.
+- El atributo [TestMethod]: Indica que un determinado método es una prueba unitaria.
+
+# Estructuras de las P.U
+- **Arrange:** Donde se inicializan los objetos necesarios para la ejecucion del codigo.
+- **Act:** Donde se eejcuta el método que se va a probar y se obtiene el resultado.
+- **Assert:** Donde se comprueba que el resultado obtenido es el esperado.
+
+# Nombre de los métodos de las P.U
+El nombre de la prueba unitaria debe representar lo que hace realmente la prueba, sin tener que revisar la prueba en si. Se recomienda utilizar el formato [Método]_[Escenario]_[ResultadoEsperado]
+
+Ejemplo: ProcesarRetiro_CuandoMontoEsMayoAlSaldo_SaldoInsuficiente
+
+#Recomendaciones
+- Al crear una clase de prueba, el nombre debe seguir el formato [NombreClase]Test: UserTest, CustomerTest.
+- Los métodos de prueba no deben tener parámetros.
+- los métodos de prueba deben ser de tipo Void.
+- Finalmente, se debe tener en cuenta que una prueba unitaria solo debe probar una funcionalidad especifica, si la prueba se complica por los distintos flujos que se tienen que probar, quiere decir que el método bajo prueba no sigue el principio de responsabilidad única.
