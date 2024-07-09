@@ -17,3 +17,30 @@
 4. **Acoplamiento de clases:** mide el acoplamiento a clases únicas a través de parámetros, variables locales, tipos de valor devuelto, llamadas de método, instancias genéricas o de plantilla, clases base, implementaciones de interfaz, campos definidos en tipos externos y decoración de atributos. Según el buen diseño de software, los tipos y métodos deben tener una cohesión alta y un acoplamiento bajo. Un acoplamiento alto es indicio de un diseño difícil de reutilizar y mantener debido a sus muchas interdependencias en otros tipos.
 5. **Líneas de código fuente:** indica el número exacto de líneas de código fuente que están presentes en el archivo de código fuente, incluidas las líneas en blanco. 
 6. **Líneas de código ejecutable:** Indica el número aproximado de líneas de código ejecutable o operaciones. Se trata de un recuento de número de operaciones en código ejecutable.
+
+# **Versionar una API**
+
+**Entender por que**
+* API: Una promesa de realizar los servicios descritos cuando se le solicite de manera especifica.
+* Un contrato nunca debe ser roto unilateralmente por ninguna de las partes y las consecuencias de ello serán siempre negativas.
+* Un control de versiones de API deficiente conducirá a la inestabilidad y provocará fricciones con nuestros consumidores de API; al contrario, un control de versiones de API sólido conducirá a la estabilidad y mejorará la experiencia del desarrollador.
+
+**Saber cuando**
+
+* Las APIS son contratos vivos y deberían poder crecer y mejorar de manera continua, sin embargo, esto no significa la ruptura del contrato continuamente. La clave está en comprender qué cambios implican la ruptura del contrato y cuáles no. Lo mas importante es mantener la estabilidad del consumo de la API.
+
+* **Que cambios no romperan un contrato API:**
+Los cambios continuos tienden ser aditivos: agregar nuevos campos o recursos anidados a sus representaciones de recursos, agregar nuevos puntos finales.
+* **Que cambios romperán un contrato API:**
+Los cambios importantes son cambios que requieren que el consumidor de la API realice adecuaciones para continuar consumiendo la API.
+* Eliminar o cambiar el nombre de una ruta.
+* Eliminar/Renombrar parámetros.
+* Agregue una restricción en un parámetro (isRequired)
+* Eliminar/cambiar el nombre de un elemento (campo) de solicitud o respuesta.
+La unica forma de minimizar las consecuencias es un plan de comunicacion sólido para atudar al consumidor de API a planificar cuándo integrar la nueva version de API.
+
+**Decidir como versionar la API**
+Tipos de versiones de API
+1. Parámetros de Consulta (Query String)
+2. Encabezado personalizado (Header)
+3. Parámetros en la URI (Path)
