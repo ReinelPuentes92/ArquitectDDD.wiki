@@ -42,5 +42,17 @@ La unica forma de minimizar las consecuencias es un plan de comunicacion sólido
 **Decidir como versionar la API**
 Tipos de versiones de API
 1. Parámetros de Consulta (Query String)
+![image](https://github.com/ReinelPuentes92/ArquitectDDD/assets/56853061/d7162698-f6d6-4be0-b674-b863afdd3f9d)
 2. Encabezado personalizado (Header)
+![image](https://github.com/ReinelPuentes92/ArquitectDDD/assets/56853061/c9bc592f-d10f-4e9e-aa23-233c0803d4f0)
 3. Parámetros en la URI (Path)
+![image](https://github.com/ReinelPuentes92/ArquitectDDD/assets/56853061/e6bbedb5-28a4-47d6-a32e-bf850e9f2f0f)
+
+Ademas de decidir el tipo de versionado, también será necesario el formato del valor de la version.
+* Versionado semanticó como major.minor.patch. Por ejemplo, 1.2.0
+* Versión PRINCIPAL cuando realiza cambios que rompen el contrato de la API:
+* Versión MENOR cuando agrega funcionalidades de manera compatible con las versiones anteriores.
+* Versión PATCH cuando realiza correcciones de errores compatibles con versiones anteriores.
+Los valores MINOR y PATCH son transparentes para el cliente y se utilizarán internamente.
+
+
